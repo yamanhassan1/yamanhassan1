@@ -1,6 +1,7 @@
-&#x20;\<p align="center">
-&#x20; \<img src="assets/github-banner.png" width="100%" alt="Yaman Hassan - Software Engineer" />
-\</p>
+```markdown
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Yaman Hassan - Software Engineer" />
+</p>
 
 # Yaman Hassan
 
@@ -110,51 +111,58 @@ My technical experience spans multiple areas of software development. I continue
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,cpp,go](https://skillicons.dev/icons?i=js,ts,python,java,cpp,go)" alt="Programming Languages" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,go" alt="Programming Languages" />
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,tailwind,vite)" alt="Frontend Technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" alt="Frontend Technologies" />
+</p>
 
 ### Backend & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,redis)" alt="Backend and Databases" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,redis" alt="Backend and Databases" />
+</p>
 
 ### AI & Data Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,sklearn](https://skillicons.dev/icons?i=python,tensorflow,sklearn)" alt="AI and Machine Learning" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" alt="AI and Machine Learning" />
+</p>
 
 ### Mobile & Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,androidstudio,docker,git,github,vscode,postman](https://skillicons.dev/icons?i=react,androidstudio,docker,git,github,vscode,postman)" alt="Development Tools" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,androidstudio,docker,git,github,vscode,postman" alt="Development Tools" />
+</p>
 
 ---
 
 ## Current Focus
 
-| Area                | What I'm Exploring                                            |
-| ------------------- | ------------------------------------------------------------- |
-| AI Engineering      | LLM applications, RAG, AI agents and intelligent coding tools |
-| Backend Engineering | API architecture, authentication and scalable services        |
-| System Design       | Distributed systems, architecture and software design         |
-| Cloud & DevOps      | Docker, deployment, infrastructure and automation             |
-| Systems Programming | Go, Rust and performance-oriented development                 |
+| Area | What I'm Exploring |
+|---|---|
+| AI Engineering | LLM applications, RAG, AI agents and intelligent coding tools |
+| Backend Engineering | API architecture, authentication and scalable services |
+| System Design | Distributed systems, architecture and software design |
+| Cloud & DevOps | Docker, deployment, infrastructure and automation |
+| Systems Programming | Go, Rust and performance-oriented development |
 
 ---
 
 ## GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=yamanhassan1&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github](https://github-readme-stats.vercel.app/api?username=yamanhassan1\&show_icons=true\&hide_border=true\&theme=github_dark\&rank_icon=github)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yamanhassan1&layout=compact&hide_border=true&theme=github_dark&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=yamanhassan1\&layout=compact\&hide_border=true\&theme=github_dark\&langs_count=8)" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yamanhassan1&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yamanhassan1&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=yamanhassan1&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=yamanhassan1\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=yamanhassan1&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
@@ -170,17 +178,18 @@ I'm always interested in meaningful technical discussions, collaborative project
 
 ## Connect
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/yamanhassan1](https://github.com/yamanhassan1)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/yaman-hassan-b35746243/](https://www.linkedin.com/in/yaman-hassan-b35746243/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://github.com/yamanhassan1">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/yaman-hassan-b35746243/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Always learning. Always building. Always exploring.\</sub>
-\</p>
+<p align="center">
+  <sub>Always learning. Always building. Always exploring.</sub>
+</p>
+```

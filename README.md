@@ -1,4 +1,3 @@
-```markdown
 <p align="center">
   <img src="assets/github-banner.png" width="100%" alt="Yaman Hassan - Software Engineer" />
 </p>
@@ -13,7 +12,7 @@ Building software, exploring intelligent systems, and turning ideas into practic
 
 ## About
 
-I'm a Computer Science student and software developer interested in building complete software systems, from intuitive user interfaces to backend infrastructure and AI-powered applications.
+I'm a Computer Science student and software developer interested in building complete software systems — from intuitive user interfaces to backend infrastructure and AI-powered applications.
 
 My interests extend beyond writing code. I enjoy understanding how systems work, exploring different technologies, researching engineering concepts, and finding practical ways to solve complex problems.
 
@@ -192,4 +191,3 @@ I'm always interested in meaningful technical discussions, collaborative project
 <p align="center">
   <sub>Always learning. Always building. Always exploring.</sub>
 </p>
-```
